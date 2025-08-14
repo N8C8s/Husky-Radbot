@@ -1,0 +1,3 @@
+<launch>
+  <node pkg="heatmap_pkg" type="heatmap_node.py" name="heatmap_node" output="screen"/>
+</launch>

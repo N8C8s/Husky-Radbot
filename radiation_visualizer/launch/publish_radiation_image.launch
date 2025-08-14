@@ -1,0 +1,8 @@
+<launch>
+  <node name="radiation_image_publisher" pkg="radiation_visualizer" type="radiation_image_publisher.py" output="screen">
+    <param name="csv_file"       value="/home/administrator/radiation.csv"/>
+    <param name="frame_id"       value="map"/>
+    <param name="image_topic"    value="/radiation_heatmap_image"/>
+    <param name="rate"           value="1.0"/>
+  </node>
+</launch>

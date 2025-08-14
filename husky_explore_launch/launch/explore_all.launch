@@ -1,0 +1,13 @@
+<launch>
+  <!-- LiDAR Driver -->
+  <include file="$(find lms1xx)/launch/LMS1xx.launch" />
+
+  <!-- Gmapping -->
+  <node pkg="gmapping" type="slam_gmapping" name="slam_gmapping" output="screen" />
+
+  <!-- Navigation Stack -->
+  <include file="$(find husky_navigation)/launch/move_base.launch" />
+
+  <!-- Explore Lite -->
+  <include file="$(find explore_lite)/launch/explore.launch" />
+</launch>
